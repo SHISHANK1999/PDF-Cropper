@@ -1,0 +1,5 @@
+{
+  "name": "Precision PDF Cropper",
+  "description": "A client-side secure PDF crop tool. Upload documents, visually select crop areas per page or globally, and download the modified PDF instantly.",
+  "requestFramePermissions": []
+}
